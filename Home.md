@@ -13,13 +13,12 @@ If we have time we would like to implement an algorithm that goes to target webs
 ### Features:
 * Events: going/interested
 * User: guest, admin/moderator, verified user/organization, user
-* Comments: likes
-* Search:
-* Filter:
+* Comments, likes
+* Search
+* Filter
 * Media content: videos, picture
-* Tags/categories for eg: activism versus electoral politics
-* If extra time:
-Algorithm searching for events
+* Tags/categories (activism, electoral politics,etc)
+* If extra time: Algorithm searching for events
 
 ## II. Project Requirement: 
 Our platform will contain the following dynamic elements. When a new event is added to the database by our users, an event overview tag will be added to the website along with the event’s details, photos and other related multimedia contents. Similarly, comments will be dynamically added to the websites.   
