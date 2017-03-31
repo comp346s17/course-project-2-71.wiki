@@ -1,4 +1,4 @@
-Name: Phúc Nguyễn and Eloá Verona Franca
+Name: Phúc Nguyễn and Eloá Verona Franca   
 Team name: **2.71**  
 # Application name: 
 # Politiká - “Affairs of the cities”
