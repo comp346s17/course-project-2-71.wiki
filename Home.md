@@ -27,10 +27,9 @@ Users can add comments, likes or express interest in going to an event by clicki
 We will research similar event website and use similar navigation schemes so users don’t need to take much time learning to use the page. The website will have responsive design. More popular or urgent posts will be shown at the top on home page, giving user suggestions on how to benefit from the website.
 
 ## III. Team Roles and Responsibility:
-
 All team members want to contribute to front and back end of the application. However, Phúc will take the lead with the design aspects and the front end, and Eloá will take the lead for the back-end and to keep the project on schedule. 
 
-## IV. Milestones and timeline:
+## IV. Milestones and Timeline:
 + **4/3** -- Sketchout mockup: homepage, user, event
 + **4/5** -- Requirements: frameworks for front and backend
 + **4/6** -- Mockup
