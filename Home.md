@@ -1,13 +1,14 @@
-Name: Phúc Nguyễn and Eloá  
+Name: Phúc Nguyễn and Eloá Verona Franca
 Team name: **2.71**  
-# Application name: Politiká - “Affairs of the cities”
+# Application name: 
+# Politiká - “Affairs of the cities”
 
 ## I. Description:
-We want to create a platform where users can add, search for and organize events relating political engagement in the Twin Cities (TC). In our platform, users would be able to search and find clear information about events happening in the area. They also can create and promote events they are organizing themselves. In those event pages, users would be able to say whether they want to attend an event or not, post comments and questions as well as photos and videos from those events. 
+We want to create a platform where users can add, search for and organize events relating political engagement in the Twin Cities (TC). In our platform, users would be able to search and find clear information about events happening in the area. They also can create and promote events they are organizing themselves. In those event pages, users would be able to say whether they want to attend an event or not, post comments and questions as well as photos and videos from those events.  
 Events would be divided in different categories, for examples, if they are official city events,
-related to electoral process, organized by the community, etc. User also would be able to filter events based on location, congressional district, ward, neighborhood, school district and other relevant political divisions. 
-	We envision to have verified users that often organize events and/or are associated with TC organizations. 
-	If we have time we would like to implement an algorithm that goes to target websites to search for relevant events that could be automatically posted to our portal. 
+related to electoral process, organized by the community, etc. User also would be able to filter events based on location, congressional district, ward, neighborhood, school district and other relevant political divisions.   
+We envision to have verified users that often organize events and/or are associated with TC organizations. 
+If we have time we would like to implement an algorithm that goes to target websites to search for relevant events that could be automatically posted to our portal. 
 
 ### Features:
 * Events: going/interested
@@ -21,8 +22,8 @@ related to electoral process, organized by the community, etc. User also would b
 Algorithm searching for events
 
 ## II. Project Requirement: 
-Our platform will contain the following dynamic elements. When a new event is added to the database by our users, an event overview tag will be added to the website along with the event’s details, photos and other related multimedia contents. Similarly, comments will be dynamically added to the websites. 
-Users can add comments, likes or express interest in going to an event by clicking on buttons or typing into input text area. We will use AJAX to update these details about an event. We will also use AJAX to implement filter and search for events in our database. With AJAX, user interaction with the page go more smoothly as the page doesn’t have to reload after every piece of information is submitted.
+Our platform will contain the following dynamic elements. When a new event is added to the database by our users, an event overview tag will be added to the website along with the event’s details, photos and other related multimedia contents. Similarly, comments will be dynamically added to the websites.   
+Users can add comments, likes or express interest in going to an event by clicking on buttons or typing into input text area. We will use AJAX to update these details about an event. We will also use AJAX to implement filter and search for events in our database. With AJAX, user interaction with the page go more smoothly as the page doesn’t have to reload after every piece of information is submitted.  
 We will research similar event website and use similar navigation schemes so users don’t need to take much time learning to use the page. The website will have responsive design. More popular or urgent posts will be shown at the top on home page, giving user suggestions on how to benefit from the website.
 
 ## III. Team Roles and Responsibility:
