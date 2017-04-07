@@ -35,10 +35,10 @@ User enters text to search for matching text from event names/descriptions/etc. 
 - Display of events on home page:
   - When guests visit the site, selected top events that have high participation and are coming up soon will be shown. If a user is logged in, instead of of the top events, they will be shown events they have said they are going to. If they have no events coming up, they will be shown top events. When there are no events in the database, grey text saying “Log in or Create an account to Add event” (for guests) or “Add event button to add event” (for logged-in users) will be shown. The user can click on the title of those events and be taken to that event page for more information. User, if logged-in, can also click on “I’m going!” button to add the event to their list of events and increment the count of people going to the event. Otherwise, they will be asked to log in or create account.
 
-- Search Result:
-  - In the search result page the user will see a list of events that match the search. If they click on an event they will be taken to the event page.
-  - If there are no results matching the user search, a message will appear stating that. Users can make a new search if they want to. 
-  - There will still be the search bar, advanced search, add new event, log in and create account, and home buttons similar to home page.
+**Search Result:**
+- In the search result page the user will see a list of events that match the search. If they click on an event they will be taken to the event page.
+- If there are no results matching the user search, a message will appear stating that. Users can make a new search if they want to. 
+- There will still be the search bar, advanced search, add new event, log in and create account, and home buttons similar to home page.
 
 **Event Page:**
 - Going to an event page, user will see name of the event, other descriptive information about the event. User can click home button or back button to create new search.
