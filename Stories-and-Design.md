@@ -5,11 +5,15 @@ Team name: **2.71**
 
 # Wireframes:
 
-### Home page:
+### Early version: Home page, advanced search page and event page
+![Early_version](https://i.imgur.com/CepBtJb.jpg)
+
+
+### Final version: Home page
 ![Home page](https://i.imgur.com/Jt8ypEe.png)
-### Advanced search page: 
+### Final version: Advanced search page 
 ![Advanced_search_page](https://i.imgur.com/UqUm1mZ.png)
-### Event page:
+### Final version: Event page
 ![Event_page](https://i.imgur.com/UbvjvIu.png)
 
 # Mockup:
